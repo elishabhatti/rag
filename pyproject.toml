@@ -11,6 +11,8 @@ dependencies = [
     "langchain>=1.6.0",
     "langchain-community>=0.4.2",
     "langchain-core>=1.9.4",
+    "pymupdf>=2.2",
+    "pypdf>=7.3.1",
 ]
 
 [project.scripts]
